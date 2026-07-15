@@ -1,0 +1,13 @@
+build/
+.vs/
+out/
+CMakeSettings.json
+CMakeUserPresets.json
+*.exe
+*.o
+*.obj
+*.lib
+*.a
+*.pdb
+*.suo
+*.user
